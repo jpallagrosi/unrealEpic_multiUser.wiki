@@ -1,4 +1,4 @@
-# **Deployment:**
+# **Deployment**
 Add the post script _unrealEpic_multiUser.sh_ in the same policy as the package. \
 **Set the local admin in Parameter 4.** \
 This will install both the LaunchAgent _com.epic.manifests.plist_ and the script _epicManifests_cp.sh_ in the correct locations. \
